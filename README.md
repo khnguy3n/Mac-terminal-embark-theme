@@ -3,7 +3,7 @@
 A dark, pastel color theme for the native macOS Terminal, inspired by [Embark](https://embark-theme.github.io/).
 
 ## Screenshot
-![Embark theme preview](terminal.png)
+![Embark theme preview](assets/terminal.png)
 
 ## Getting Started
 

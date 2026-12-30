@@ -2,6 +2,9 @@
 
 A dark, pastel color theme for the native macOS Terminal, inspired by [Embark](https://embark-theme.github.io/).
 
+## Screenshot
+![Embark theme preview](terminal.png)
+
 ## Getting Started
 
 1. Download [Embark.terminal](./Embark.terminal) or clone this repository.
